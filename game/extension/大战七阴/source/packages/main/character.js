@@ -204,4 +204,5 @@ export const characters = {
 	"shanhetu_beiwang_qingniujiao": ["male", "qun", "6/6/4", ["re_boss_lianyu", "equip_baipidao", "re_boss_tianfa", "zaiqi", "shangshi", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 	"shanhetu_beiwang_mianyang": ["male", "qun", "5/5/6", ["re_boss_lianyu", "equip_tengjia", "duanchang", "re_boss_duanhun", "reborn_bailang", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 	"shanhetu_beiwang_bailang": ["male", "qun", "14/14/6", ["re_boss_lianyu", "equip_gouxiang", "re_boss_dongdang", "xinfu_langxi", "mb_meibu", "re_boss_langxi", "re_boss_xuzhang", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
+	"shanhetu_fadong_wuanguo": ["male", "qun", "8/8/7", ["re_boss_lianyu", "equip_zhangbashemao", "equip_baiyinshizi", "boss_wuzang", "zhengu", "re_boss_yinzei", "kongcheng", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 }
