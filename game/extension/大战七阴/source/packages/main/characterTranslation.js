@@ -216,5 +216,6 @@ export const translation = {
 	"shanhetu_beiwang_mianyang": "北望篇绵羊",
 	"shanhetu_beiwang_bailang": "北望篇白狼",
 	"shanhetu_fadong_wuanguo": "伐董篇武安国",
-	"shanhetu_fadong_taishici": "伐董篇祢衡",
+	"shanhetu_fadong_miheng": "伐董篇祢衡",
+	"shanhetu_fadong_qingniujiao": "伐董篇青牛角",
 }
