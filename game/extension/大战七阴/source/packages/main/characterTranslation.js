@@ -218,4 +218,5 @@ export const translation = {
 	"shanhetu_fadong_wuanguo": "伐董篇武安国",
 	"shanhetu_fadong_miheng": "伐董篇祢衡",
 	"shanhetu_fadong_qingniujiao": "伐董篇青牛角",
+	"shanhetu_fadong_yudigen": "伐董篇于羝根",
 }
