@@ -107,6 +107,8 @@ export const skillTranslation = {
 	"re_boss_tianfa_info": "准备阶段，随机向所有角色分配等同你体力上限的火焰伤害，此伤害视为无伤害来源。",
 	"re_boss_langxi": "狼袭",
 	"re_boss_langxi_info": "每个人的准备阶段，你可以对一名体力值小于等于你的其他角色造成1~2点随机伤害。",
+	"re_boss_jicai": "积财",
+	"re_boss_jicai_info": "锁定技，一名角色回复体力后，你与其各摸一张牌。",
 
 	"equip_zhugeliannu": "持弩",
 	"equip_zhugeliannu_info": "锁定技，游戏开始时，将【诸葛连弩】置入你的装备区。",
@@ -616,7 +618,7 @@ export const skillTranslation = {
 	// shanhetu_beiwang_mianyang
 	"reborn_bailang": "重生",
 	"reborn_bailang_info": "锁定技，当你死亡时，你将此武将牌替换为白狼。",
-	
+
 	"re_boss_longwei_qingniujiao": "龙卫",
 	"re_boss_longwei_qingniujiao_info": "出牌阶段限一次，召唤1个随从，若有随从已阵亡，则改为将其复活，并令其摸牌至5。",
 

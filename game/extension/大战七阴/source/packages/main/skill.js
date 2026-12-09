@@ -1109,6 +1109,19 @@ export const skills = {
 		},
 	},
 
+	"re_boss_jicai": {
+		trigger: { global: "recoverAfter" },
+		forced: true,
+		logTarget: "player",
+		content() {
+			if (trigger.player == player) {
+				player.draw(2);
+			} else {
+				game.asyncDraw([player, trigger.player]);
+			}
+		},
+	},
+
 	"equip_zhugeliannu": {
 		forced: true,
 		filter: function (event, player) {
