@@ -34,9 +34,13 @@ export async function content(config, pack) {
 		"caomao", "zhangxuan", "dc_zhouxuān", "xuelingyun", "shen_zhangfei", "shen_zhangjiao", "luyi",
 		"sunlingluan", "wu_zhugeliang", "wu_luxun", "dc_xujing", "yue_caiwenji", "wu_guanyu", "dc_sb_simayi",
 		"bailingyun", "dc_sunchen", "dc_liubei", "dc_caocao", "dc_sunquan", "dc_sunce", "dc_zhaoyun", "dc_wuyi",
-		"chengui", "star_caoren", "dc_shen_huatuo", "dc_liuye", "zerong", "yue_miheng", "caoxian"];
-	lib.devil_characters.mobile_list = ["shen_xunyu", "yangbiao", "sp_duyu", "sb_caopi"];
-	lib.devil_characters.ol_list = ["huangchengyan", "ol_weiyan", "panshu", "wolongfengchu", "shen_caopi", "wangyan"];
+		"chengui", "star_caoren", "dc_shen_huatuo", "dc_liuye", "zerong", "yue_miheng", "caoxian", "v_dongzhuo",
+		"v_sunquan", "v_zhangliao", "v_machao", "v_lvbu", "shen_huangzhong", "shen_pangtong"
+	];
+	lib.devil_characters.mobile_list = ["shen_xunyu", "yangbiao", "sp_duyu", "sb_caopi", "mb_caomao", "mb_shen_jiangwei"];
+	lib.devil_characters.ol_list = ["huangchengyan", "ol_weiyan", "panshu", "wolongfengchu", "shen_caopi", "wangyan",
+		"dm_lvbu", "dm_diaochan", "dm_sunquan", "dm_zhangfei", "ol_nanhualaoxian"
+	];
 	lib.devil_characters.other_list = ["sp_xiahoushi", "tw_dongzhao"];
 
 	lib.devil_characters.all_devil_list = [...lib.devil_characters.old_dc_list, ...lib.devil_characters.dc_list,
