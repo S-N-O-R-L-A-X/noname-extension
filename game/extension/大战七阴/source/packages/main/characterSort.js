@@ -52,7 +52,8 @@ export const sort = {
 			"shanhetu_junshi_shoushangdebaihu", "shanhetu_junshi_jiededaofei", "shanhetu_junshi_shibixie"
 		],
 		against7devil_shanhetu_fadong_boss: [
-			"shanhetu_fadong_liusandao"
+			"shanhetu_fadong_liusandao", "shanhetu_fadong_wuanguo", "shanhetu_fadong_miheng",
+			"shanhetu_fadong_qingniujiao", "shanhetu_fadong_yudigen"
 		],
 		against7devil_shanhetu_beiwang_boss: ["shanhetu_beiwang_yangyi", "shanhetu_beiwang_guojia",
 			"shanhetu_beiwang_yuejin", "shanhetu_beiwang_guanyu", "shanhetu_beiwang_caoxiu",

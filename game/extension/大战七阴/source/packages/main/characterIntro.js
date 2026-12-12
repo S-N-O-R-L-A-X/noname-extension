@@ -195,4 +195,8 @@ export const intro = {
 	"shanhetu_beiwang_qingniujiao": "来源于山河图北望篇冀州关内青牛角，没有任何改动。<br>【强度】★★★★<br> 【亮点】",
 	"shanhetu_beiwang_mianyang": "来源于山河图北望篇冀州关内绵羊，没有任何改动。<br>【强度】★★★★★<br> 【亮点】亡语",
 	"shanhetu_beiwang_bailang": "来源于山河图北望篇冀州关内白狼，没有任何改动。<br>【强度】★★★★<br> 【亮点】直伤",
+	"shanhetu_fadong_wuanguo": "来源于山河图伐董篇广成关内武安国，没有任何改动。<br>【强度】★★★★<br> 【亮点】",
+	"shanhetu_fadong_miheng": "来源于山河图伐董篇广成关内祢衡，没有任何改动。<br>【强度】★★★★<br> 【亮点】回血",
+	"shanhetu_fadong_qingniujiao": "来源于山河图伐董篇广成关内青牛角，没有任何改动。<br>【强度】★★★★<br> 【亮点】",
+	"shanhetu_fadong_yudigen": "来源于山河图伐董篇广成关内于羝根，没有任何改动。<br>【强度】★★★★<br> 【亮点】",
 }
