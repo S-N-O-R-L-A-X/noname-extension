@@ -714,6 +714,11 @@
     "ChineseName": "隐贼",
     "info": "锁定技，当其他角色对你造成伤害后，若你没有手牌，你随机获得其一张牌。"
   },
+  "re_boss_jicai": {
+    "EnglishName": "re_boss_jicai",
+    "ChineseName": "积财",
+    "info": "锁定技，一名角色回复体力后，你与其各摸一张牌。"
+  },
   "re_boss_baoyu": {
     "EnglishName": "re_boss_baoyu",
     "ChineseName": "暴雨",
