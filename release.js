@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execSync, execFileSync } = require('child_process');
 
 // 配置
 const EXTENSION_DIR = './game/extension';
@@ -74,9 +74,13 @@ function createRelease(tagName, releaseName, description, assetPath) {
     console.log(`上传文件: ${assetPath}`);
     
     // 创建 release 并上传文件
-    const command = `gh release create "${tagName}" "${assetPath}" --repo ${REPO_OWNER}/${REPO_NAME} --title "${releaseName}" --notes "${description.replace(/"/g, '\\"').replace(/\n/g, '\\n')}"`;
-    
-    execSync(command, { stdio: 'inherit' });
+    // 通过 stdin 传入 `--notes-file -`，避免 shell 转义把换行变成字面量 \n
+    execFileSync('gh', [
+      'release', 'create', tagName, assetPath,
+      '--repo', `${REPO_OWNER}/${REPO_NAME}`,
+      '--title', releaseName,
+      '--notes-file', '-',
+    ], { stdio: ['pipe', 'inherit', 'inherit'], input: description });
     
     console.log(`\n✅ Release ${tagName} 创建成功！`);
   } catch (error) {
