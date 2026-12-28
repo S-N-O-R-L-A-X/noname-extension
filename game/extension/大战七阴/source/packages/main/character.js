@@ -209,5 +209,6 @@ export const characters = {
 	"shanhetu_fadong_qingniujiao": ["male", "qun", "8/8/7", ["re_boss_lianyu", "equip_renwangdun", "equip_tianjitu", "xinleiji", "xinguidao", "olyajiao", "olhuojie", "clanshangshen", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 	"shanhetu_fadong_yudigen": ["male", "qun", "8/8/7", ["re_boss_lianyu", "olliyong", "jiang", "kongcheng", "luoyi", "olsbdouchan", "huituo", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 	"shanhetu_fadong_yudu": ["male", "qun", "8/8/7", ["re_boss_lianyu", "equip_huxinjing", "buqu", "olsanyao", "liexian", "re_boss_dungong", "juexiang_lie", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
-	"shanhetu_fadong_baique": ["male", "qun", "8/8/7", ["re_boss_lianyu", "equip_gudingdao", "re_boss_juepan", "clanzhongliu", "chengxiang", "yizhao", "sijun", "jiaozi", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
+	"shanhetu_fadong_baique": ["male", "qun", "7/7/7", ["re_boss_lianyu", "equip_gudingdao", "re_boss_juepan", "clanzhongliu", "chengxiang", "yizhao", "sijun", "jiaozi", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
+	"shanhetu_fadong_zhangbaiqi": ["male", "qun", "8/8/7", ["re_boss_lianyu", "equip_zhangbashemao", "yimie", "paoxiao", "shangshi", "re_boss_baoli"], ["zhu", "boss", "bossallowed"]],
 }

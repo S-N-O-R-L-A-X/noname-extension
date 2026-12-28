@@ -221,4 +221,5 @@ export const translation = {
 	"shanhetu_fadong_yudigen": "伐董篇于羝根",
 	"shanhetu_fadong_yudu": "伐董篇于毒",
 	"shanhetu_fadong_baique": "伐董篇白雀",
+	"shanhetu_fadong_zhangbaiqi": "伐董篇张白骑",
 }
